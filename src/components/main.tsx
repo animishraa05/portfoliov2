@@ -55,7 +55,7 @@ export const Main = () => {
       </div>
 
       <p className="text-pretty text-sm text-secondary-foreground md:text-base">
-        a 4th-year backend engineer at IIPS, passionate about crafting robust solutions. Actively seeking opportunities.
+       4th-year backend engineer at IIPS, passionate about crafting robust solutions. Actively seeking opportunities.
       </p>
 
 
